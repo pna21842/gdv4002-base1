@@ -1,5 +1,4 @@
 #include "Engine.h"
-#include "Satellite.h"
 
 
 // Function prototypes
@@ -22,7 +21,7 @@ int main(void) {
 
 	//
 	// Setup game scene objects here
-	//;
+	//
 
 
 	//
